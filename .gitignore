@@ -1,0 +1,40 @@
+# 构建产物
+/build/
+/build-*/
+/cmake-build-*/
+/out/
+/dist/
+*.exe
+*.dll
+*.so
+*.dylib
+*.obj
+*.o
+*.pdb
+
+# CMake / Qt Creator / IDE
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+*.user
+*.user.*
+.qtc_clangd/
+.vs/
+.vscode/
+.idea/
+
+# 本地配置与日志
+*.log
+logs/
+config.local.*
+
+# 密钥/证书
+*.pem
+*.key
+*.pfx
+*.p12
+secrets/
+
+# OS
+.DS_Store
+Thumbs.db
